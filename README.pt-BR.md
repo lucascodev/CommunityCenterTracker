@@ -1,5 +1,7 @@
 # Community Center Tracker
 
+![Community Center Tracker](docs/images/banner.png)
+
 Mod para [Stardew Valley](https://www.stardewvalley.net/) 1.6 que mostra tudo o que ainda falta entregar no Centro Comunitário, agrupado por sala e por pacote.
 
 *[Read in English](README.md)*
