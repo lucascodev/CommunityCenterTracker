@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in the tracker is wrong or the game shows an error.
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: smapi-log
+    attributes:
+      label: SMAPI log
+      description: Upload your log at https://smapi.io/log and paste the link here.
+      placeholder: https://smapi.io/log/...
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: bundles
+    attributes:
+      label: Bundle type
+      options:
+        - Normal
+        - Remixed
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods that change the Community Center or bundles
+      description: Leave empty if none.

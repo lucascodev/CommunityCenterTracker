@@ -1,0 +1,10 @@
+{
+  "Name": "Community Center Tracker",
+  "Author": "Lucas Reis",
+  "Version": "0.2.0",
+  "Description": "Shows what is still missing to complete the Community Center bundles.",
+  "UniqueID": "LucasCodev.CommunityCenterTracker",
+  "EntryDll": "CommunityCenterTracker.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
