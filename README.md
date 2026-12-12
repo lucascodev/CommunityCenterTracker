@@ -1,5 +1,7 @@
 # Community Center Tracker
 
+![Community Center Tracker](docs/images/banner.png)
+
 A [Stardew Valley](https://www.stardewvalley.net/) 1.6 mod that shows everything you still need to deliver to the Community Center, grouped by room and bundle.
 
 *[Leia em português](README.pt-BR.md)*
